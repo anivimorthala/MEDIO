@@ -38,6 +38,35 @@ Modern smartphone users run 4 to 6 separate bloated apps just to view photos, wa
 
 ---
 
+## 📱 App Preview — Innovation in Navigation (`v1.1.0`)
+
+MEDIO's standout architectural feature is its **switchable navigation engine**, crafted specifically for one-handed thumb ergonomics on modern tall and curved Android displays:
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <img src="assets/screenshots/01_navigation_picker.png" width="185" alt="Navigation Settings" /><br />
+        <sub><b>3 Switchable Modes</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/screenshots/02_classic_navigation.png" width="185" alt="Classic Navigation Mode" /><br />
+        <sub><b>Classic + Upward Mini-Player</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/screenshots/03_dynamic_island.png" width="185" alt="Dynamic Island Navigation" /><br />
+        <sub><b>Dynamic Island (Collapsed &amp; Expanded)</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/screenshots/04_floating_sidebar.png" width="185" alt="Floating Edge Sidebar" /><br />
+        <sub><b>Floating Edge Sidebar (Left/Right)</b></sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
+---
+
 ## 📱 The 4 Core Experiences
 
 <p align="center">
@@ -73,13 +102,13 @@ Modern smartphone users run 4 to 6 separate bloated apps just to view photos, wa
 
 | Module | Core Capabilities |
 | :--- | :--- |
+| **🧭 3 Switchable Navigation Modes** | Switch instantly between **Classic Mode** (upward-responsive dual mini-player & bottom tabs), **Dynamic Island** (floating status pill expanding into a 4-in-1 launcher), and **Floating Edge Sidebar** (dockable to Left/Right edge and Top/Down position for effortless curved screen reach). |
 | **📸 Studio Gallery &amp; Editor** | Instant thumbnail decoding, EXIF metadata inspector, smooth pinch-to-zoom viewer, full editing suite (Crop, Aspect ratios, Exposure, Warmth, Contrast, 12 non-destructive filters), markup neon brushes, custom user location watermarks (`📍 City, Country`), and selective privacy mosaic blur. |
 | **🎬 Universal Video Player** | Hardware-accelerated decoding for **MP4, MKV, WebM, AVI, MOV, 3GP**. Smooth seeking, dual-tap 10s skip, vertical swipe gestures for Brightness (left) &amp; Volume (right), two-finger zoom, multi-track audio switching, and embedded/external SRT &amp; VTT subtitle sync. |
 | **🎵 Hi-Fi Offline Music** | Studio-grade playback for **FLAC, MP3, WAV, AAC, OGG, OPUS**. Real-time scrolling karaoke `.lrc` synced lyrics, album art extraction, smart playlists, shuffle/repeat, sleep timer, and full Android System Media Session notification &amp; lockscreen integration. |
 | **🗂️ File Manager &amp; Archive Engine** | Clean folder explorer with storage categorization. Native password-protected **Zip, 7z, Tar, and RAR** extraction &amp; compression. Built-in offline document viewer for **PDF** (with search &amp; text highlight), **DOCX, XLSX, and PPTX**. |
 | **🔐 Zero-Knowledge Security Vault** | Military-grade **AES-256** encrypted private locker for sensitive photos, videos, and confidential documents. Secured by Android Biometrics (Fingerprint/Face) and user PIN, complete with encrypted offline backup &amp; 16-word recovery keys. |
 | **♻️ Safe Trash &amp; Auto-Purge** | Two-stage soft deletion protecting against accidental data loss. Deleted items remain safely recoverable for 30 days before automatic cleanup, with 1-tap instant restoration. |
-| **🎨 3 Navigation Modes &amp; Dynamic Theming** | Switch seamlessly between **Classic Mode** (upward responsive navigation), **Dynamic Island** (quick status pill with expandable shortcuts), and **Floating Sidebar** (edge-swipable quick drawer) with AMOLED pure black and adaptive color accents. |
 
 ---
 
