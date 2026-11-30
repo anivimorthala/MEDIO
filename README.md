@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.1.0-06B6D4?style=for-the-badge" alt="Version v1.1.0" />
+  <img src="https://img.shields.io/badge/Version-v1.1.1-06B6D4?style=for-the-badge" alt="Version v1.1.1" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Privacy-100%25%20Offline--First-F59E0B?style=for-the-badge" alt="100% Offline-First" />
   <img src="https://img.shields.io/badge/Security-AES--256%20Vault-8B5CF6?style=for-the-badge" alt="AES-256 Vault" />
@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm64.apk">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.0%20·%2045.1%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.0 APK" />
+  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm64.apk">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.1%20·%2050.2%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.1 APK" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm32.apk">Download ARM32 APK (38.1 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-x86_64.apk">Download x86_64 APK (47.4 MB)</a></sub>
+  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm32.apk">Download ARM32 APK (43.3 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-x86_64.apk">Download x86_64 APK (52.5 MB)</a></sub>
 </p>
 
 ---
@@ -38,7 +38,7 @@ Modern smartphone users run 4 to 6 separate bloated apps just to view photos, wa
 
 ---
 
-## 📱 App Preview — Innovation in Navigation (`v1.1.0`)
+## 📱 App Preview — Innovation in Navigation (`v1.1.1`)
 
 MEDIO's standout architectural feature is its **switchable navigation engine**, crafted specifically for one-handed thumb ergonomics on modern tall and curved Android displays:
 
@@ -114,7 +114,7 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ## 🚀 Quick Start (3 Steps)
 
-1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.1.0`)** button above for the recommended `arm64-v8a` build.
+1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.1.1`)** button above for the recommended `arm64-v8a` build.
 2. **Install on Android** — Open the downloaded APK and allow **"Install from this source"** in your browser/Files app if prompted.
 3. **Grant Storage Permission** — Launch **MEDIO** and allow storage access so it can organize your media library.
 
@@ -132,29 +132,29 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ---
 
-## 📦 Download & Verification (`v1.1.0`)
+## 📦 Download & Verification (`v1.1.1`)
 
 | Build | Architecture | Size | SHA-256 Checksum |
 | :--- | :--- | :---: | :--- |
-| **[MEDIO-v1.1.0-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 45.11 MB | `1C437455EEBB84BEC394A707D6EF149DBF43E50309A1259A7FDA406B078A6BD3` |
-| **[MEDIO-v1.1.0-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 38.14 MB | `41D77927E7B5940859039D0ED12B5BEEB85AD89ACEB83BB3787A13513D5E819C` |
-| **[MEDIO-v1.1.0-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 47.36 MB | `F4D5993C0519B240A0A8F23DA866B0F0594B701CCB08DFD028BA1AB1F209BEB1` |
+| **[MEDIO-v1.1.1-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 50.24 MB | `FEE2C51749028951B6F0A77A8A54C4A5FA4311854663554ED19543446B71AF84` |
+| **[MEDIO-v1.1.1-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 43.27 MB | `E39614A496AF3128D9E9CA1CA46D26E9D432F0A6837F4DFCA8AA6AF312DF6046` |
+| **[MEDIO-v1.1.1-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 52.49 MB | `D87C40EAAA5BAB1F607B245C20731D3F76DBFCB5434A6E0703DD7EBE8B0F8989` |
 
 <details>
 <summary><b>Click to expand full SHA-1 &amp; MD5 hash keys</b></summary>
 
-#### `MEDIO-v1.1.0-arm64.apk`
-- **SHA-256**: `1C437455EEBB84BEC394A707D6EF149DBF43E50309A1259A7FDA406B078A6BD3`
+#### `MEDIO-v1.1.1-arm64.apk`
+- **SHA-256**: `FEE2C51749028951B6F0A77A8A54C4A5FA4311854663554ED19543446B71AF84`
 - **SHA-1**: `31EB022FA7191B23D7CA5C4D46C9977AF1971EE7`
 - **MD5**: `14AFE95BFA67D82F9440B691257516F4`
 
-#### `MEDIO-v1.1.0-arm32.apk`
-- **SHA-256**: `41D77927E7B5940859039D0ED12B5BEEB85AD89ACEB83BB3787A13513D5E819C`
+#### `MEDIO-v1.1.1-arm32.apk`
+- **SHA-256**: `E39614A496AF3128D9E9CA1CA46D26E9D432F0A6837F4DFCA8AA6AF312DF6046`
 - **SHA-1**: `337B3B6541B30C8A73B8982B0BBB4BA9E9BD5A32`
 - **MD5**: `F8320685C0CCAE15E47079FF15A502F2`
 
-#### `MEDIO-v1.1.0-x86_64.apk`
-- **SHA-256**: `F4D5993C0519B240A0A8F23DA866B0F0594B701CCB08DFD028BA1AB1F209BEB1`
+#### `MEDIO-v1.1.1-x86_64.apk`
+- **SHA-256**: `D87C40EAAA5BAB1F607B245C20731D3F76DBFCB5434A6E0703DD7EBE8B0F8989`
 - **SHA-1**: `5B9F8F385E2291FC0C9071A97D0B3FC1698F8106`
 - **MD5**: `8284CE2DCD8EA9D2DFE4FE050DAAE5A0`
 
