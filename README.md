@@ -2,14 +2,14 @@
   <img src="assets/app_icon.png" alt="MEDIO Logo" width="110" />
 </p>
 
-<h1 align="center">MEDIO — Offline Media Suite & File Manager</h1>
+<h1 align="center">MEDIO — Offline Media Suite &amp; File Manager</h1>
 
 <p align="center">
   <strong>Fast, Minimalist &amp; 100% Offline Android Suite Uniting Studio Gallery, Video Player, Music Player &amp; Secure File Manager</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.1.1-06B6D4?style=for-the-badge" alt="Version v1.1.1" />
+  <img src="https://img.shields.io/badge/Version-v1.1.0-06B6D4?style=for-the-badge" alt="Version v1.1.0" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Privacy-100%25%20Offline--First-F59E0B?style=for-the-badge" alt="100% Offline-First" />
   <img src="https://img.shields.io/badge/Security-AES--256%20Vault-8B5CF6?style=for-the-badge" alt="AES-256 Vault" />
@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm64.apk">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.1%20·%2050.2%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.1 APK" />
+  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm64.apk">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.0%20·%2050.2%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.0 APK" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm32.apk">Download ARM32 APK (43.3 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-x86_64.apk">Download x86_64 APK (52.5 MB)</a></sub>
+  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm32.apk">Download ARM32 APK (43.3 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-x86_64.apk">Download x86_64 APK (52.5 MB)</a></sub>
 </p>
 
 ---
@@ -32,13 +32,13 @@
 
 Modern smartphone users run 4 to 6 separate bloated apps just to view photos, watch downloaded videos, play offline music, and open documents:
 1. **Ad-Loaded, Invasive Stock Players** → Stock gallery and video player apps on modern Android ROMs frequently display banner ads, push notifications, and demand online account logins. **MEDIO has zero network telemetry, zero analytics, and requires no internet permission for media consumption.**
-2. **Scattered Storage & Heavy Memory Footprint** → Switching between heavy separate apps hogs your phone's RAM and battery. **MEDIO unites all 4 core utilities into a unified, lightweight, battery-efficient engine with seamless navigation.**
-3. **Fragile Deletion & Missing Archive Tools** → Accidental deletions on standard file managers can instantly destroy files. **MEDIO introduces a built-in 30-Day Safe Recycle Bin, AES-256 Zero-Knowledge Vault, and native RAR/7z/Zip archive extractor with password support.**
-4. **Offline Document Viewing Without Heavy Office Suites** → Opening a PDF, Word doc, or spreadsheet typically requires heavy third-party suites. **MEDIO bundles pure offline document renderers with in-document text search and highlighting.**
+2. **Scattered Storage &amp; Heavy Memory Footprint** → Switching between heavy separate apps hogs your phone's RAM and battery. **MEDIO unites all 4 core utilities into a unified, lightweight, battery-efficient engine with seamless navigation.**
+3. **Fragile Deletion &amp; Missing Archive Tools** → Accidental deletions on standard file managers can instantly destroy files. **MEDIO introduces a built-in 30-Day Safe Recycle Bin, AES-256 Zero-Knowledge Vault, and native RAR/7z/Zip archive extractor with password support.**
+4. **Offline Document Viewing Without Heavy Office Suites** → Opening a PDF, Word doc, or spreadsheet typically requires heavy third-party suites. **MEDIO bundles pure offline document renderers with in-document text search, highlighting, and bundled Office-metric fonts.**
 
 ---
 
-## 📱 App Preview — Innovation in Navigation (`v1.1.1`)
+## 📱 App Preview — Innovation in Navigation (`v1.1.0`)
 
 MEDIO's standout architectural feature is its **switchable navigation engine**, crafted specifically for one-handed thumb ergonomics on modern tall and curved Android displays:
 
@@ -102,11 +102,11 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 | Module | Core Capabilities |
 | :--- | :--- |
-| **🧭 3 Switchable Navigation Modes** | Switch instantly between **Classic Mode** (upward-responsive dual mini-player & bottom tabs), **Dynamic Island** (floating status pill expanding into a 4-in-1 launcher), and **Floating Edge Sidebar** (dockable to Left/Right edge and Top/Down position for effortless curved screen reach). |
-| **📸 Studio Gallery &amp; Editor** | Instant thumbnail decoding, EXIF metadata inspector, smooth pinch-to-zoom viewer, full editing suite (Crop, Aspect ratios, Exposure, Warmth, Contrast, 12 non-destructive filters), markup neon brushes, custom user location watermarks (`📍 City, Country`), and selective privacy mosaic blur. |
+| **🧭 3 Switchable Navigation Modes** | Switch instantly between **Classic Mode** (upward-responsive dual mini-player &amp; bottom tabs), **Dynamic Island** (floating status pill expanding into a 4-in-1 launcher), and **Floating Edge Sidebar** (dockable to Left/Right edge and Top/Down position for effortless curved screen reach). |
+| **📸 Studio Gallery &amp; Editor** | Instant thumbnail decoding, EXIF metadata inspector, smooth pinch-to-zoom viewer, full editing suite (Crop, Aspect ratios, Exposure, Warmth, Contrast, 12 non-destructive filters), markup neon brushes, dynamic user location watermarks (`📍 City, Country`), and selective privacy mosaic blur. |
 | **🎬 Universal Video Player** | Hardware-accelerated decoding for **MP4, MKV, WebM, AVI, MOV, 3GP**. Smooth seeking, dual-tap 10s skip, vertical swipe gestures for Brightness (left) &amp; Volume (right), two-finger zoom, multi-track audio switching, and embedded/external SRT &amp; VTT subtitle sync. |
 | **🎵 Hi-Fi Offline Music** | Studio-grade playback for **FLAC, MP3, WAV, AAC, OGG, OPUS**. Real-time scrolling karaoke `.lrc` synced lyrics, album art extraction, smart playlists, shuffle/repeat, sleep timer, and full Android System Media Session notification &amp; lockscreen integration. |
-| **🗂️ File Manager &amp; Archive Engine** | Clean folder explorer with storage categorization. Native password-protected **Zip, 7z, Tar, and RAR** extraction &amp; compression. Built-in offline document viewer for **PDF** (with search &amp; text highlight), **DOCX, XLSX, and PPTX**. |
+| **🗂️ File Manager &amp; Archive Engine** | Clean folder explorer with storage categorization. Native password-protected **Zip, 7z, Tar, and RAR** extraction &amp; compression. Built-in offline document viewer for **PDF** (with search &amp; text highlight), **DOCX, XLSX, and PPTX** with bundled Office fonts. |
 | **🔐 Zero-Knowledge Security Vault** | Military-grade **AES-256** encrypted private locker for sensitive photos, videos, and confidential documents. Secured by Android Biometrics (Fingerprint/Face) and user PIN, complete with encrypted offline backup &amp; 16-word recovery keys. |
 | **♻️ Safe Trash &amp; Auto-Purge** | Two-stage soft deletion protecting against accidental data loss. Deleted items remain safely recoverable for 30 days before automatic cleanup, with 1-tap instant restoration. |
 
@@ -114,7 +114,7 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ## 🚀 Quick Start (3 Steps)
 
-1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.1.1`)** button above for the recommended `arm64-v8a` build.
+1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.1.0`)** button above for the recommended `arm64-v8a` build.
 2. **Install on Android** — Open the downloaded APK and allow **"Install from this source"** in your browser/Files app if prompted.
 3. **Grant Storage Permission** — Launch **MEDIO** and allow storage access so it can organize your media library.
 
@@ -132,31 +132,31 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ---
 
-## 📦 Download & Verification (`v1.1.1`)
+## 📦 Download &amp; Verification (`v1.1.0`)
 
 | Build | Architecture | Size | SHA-256 Checksum |
 | :--- | :--- | :---: | :--- |
-| **[MEDIO-v1.1.1-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 50.24 MB | `FEE2C51749028951B6F0A77A8A54C4A5FA4311854663554ED19543446B71AF84` |
-| **[MEDIO-v1.1.1-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 43.27 MB | `E39614A496AF3128D9E9CA1CA46D26E9D432F0A6837F4DFCA8AA6AF312DF6046` |
-| **[MEDIO-v1.1.1-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.1/MEDIO-v1.1.1-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 52.49 MB | `D87C40EAAA5BAB1F607B245C20731D3F76DBFCB5434A6E0703DD7EBE8B0F8989` |
+| **[MEDIO-v1.1.0-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 50.22 MB | `9A4784DB91DBE1F8AA5686F9D08F870B5476E72C8B23C83007C28B4EC7C73825` |
+| **[MEDIO-v1.1.0-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 43.25 MB | `9FDBA9DB01E0222353BCC6E4C6B165FAEC20C0F2223D3093D2F4B0492BC02D86` |
+| **[MEDIO-v1.1.0-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 52.47 MB | `98EA5890F84CB08C84DE7EE2B6621D007BDAA3A3D8302C128E1E23D14A23DD35` |
 
 <details>
 <summary><b>Click to expand full SHA-1 &amp; MD5 hash keys</b></summary>
 
-#### `MEDIO-v1.1.1-arm64.apk`
-- **SHA-256**: `FEE2C51749028951B6F0A77A8A54C4A5FA4311854663554ED19543446B71AF84`
-- **SHA-1**: `31EB022FA7191B23D7CA5C4D46C9977AF1971EE7`
-- **MD5**: `14AFE95BFA67D82F9440B691257516F4`
+#### `MEDIO-v1.1.0-arm64.apk`
+- **SHA-256**: `9A4784DB91DBE1F8AA5686F9D08F870B5476E72C8B23C83007C28B4EC7C73825`
+- **SHA-1**: `585690F58486C5861948669038114DCAAD4726D3`
+- **MD5**: `20FABED264DD9C10D0A69838F7FC6619`
 
-#### `MEDIO-v1.1.1-arm32.apk`
-- **SHA-256**: `E39614A496AF3128D9E9CA1CA46D26E9D432F0A6837F4DFCA8AA6AF312DF6046`
-- **SHA-1**: `337B3B6541B30C8A73B8982B0BBB4BA9E9BD5A32`
-- **MD5**: `F8320685C0CCAE15E47079FF15A502F2`
+#### `MEDIO-v1.1.0-arm32.apk`
+- **SHA-256**: `9FDBA9DB01E0222353BCC6E4C6B165FAEC20C0F2223D3093D2F4B0492BC02D86`
+- **SHA-1**: `21ECB223E9ACFAC008937CFCEEBB22B7E29CEDD1`
+- **MD5**: `25579C7EBE7654831B55A2D3567A0541`
 
-#### `MEDIO-v1.1.1-x86_64.apk`
-- **SHA-256**: `D87C40EAAA5BAB1F607B245C20731D3F76DBFCB5434A6E0703DD7EBE8B0F8989`
-- **SHA-1**: `5B9F8F385E2291FC0C9071A97D0B3FC1698F8106`
-- **MD5**: `8284CE2DCD8EA9D2DFE4FE050DAAE5A0`
+#### `MEDIO-v1.1.0-x86_64.apk`
+- **SHA-256**: `98EA5890F84CB08C84DE7EE2B6621D007BDAA3A3D8302C128E1E23D14A23DD35`
+- **SHA-1**: `5C38C45715FA05322CBCF299599B90DC69196887`
+- **MD5**: `D62CB373F8D60FFC6C43AD9E9D413B44`
 
 </details>
 
