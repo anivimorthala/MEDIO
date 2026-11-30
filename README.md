@@ -164,7 +164,8 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ## 💬 Support &amp; Community
 
-- **Telegram:** [@ANIVIREDDY](https://t.me/ANIVIREDDY)
+- **Official Support Group:** [t.me/MEDIOCommunity](https://t.me/MEDIOCommunity) (@MEDIOCommunity)
+- **Direct Developer Contact:** [@ANIVIREDDY](https://t.me/ANIVIREDDY)
 - **Email:** [anivimorthala@gmail.com](mailto:anivimorthala@gmail.com)
 - **Issues &amp; Feedback:** Please report bug reports or feature requests via [GitHub Issues](https://github.com/anivimorthala/MEDIO/issues).
 
