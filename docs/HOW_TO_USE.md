@@ -155,4 +155,4 @@ Keep your most confidential photos, videos, and documents private:
 **A:** Go to **Settings → Backup & Restore**. You can export an encrypted backup file containing your playlists, favorites, and settings, and restore it on any device.
 
 #### Q: How do I report issues or suggest features?
-**A:** Reach out directly on Telegram at **[@ANIVIREDDY](https://t.me/ANIVIREDDY)** or open an issue on the [GitHub Repository](https://github.com/anivimorthala/MEDIO/issues).
+**A:** Join the official **[MEDIO Community on Telegram](https://t.me/MEDIOCommunity)** (@MEDIOCommunity) or open an issue on the [GitHub Repository](https://github.com/anivimorthala/MEDIO/issues).
