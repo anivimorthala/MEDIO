@@ -14,11 +14,15 @@
   <img src="https://img.shields.io/badge/Privacy-100%25%20Offline--First-F59E0B?style=for-the-badge" alt="100% Offline-First" />
   <img src="https://img.shields.io/badge/Security-AES--256%20Vault-8B5CF6?style=for-the-badge" alt="AES-256 Vault" />
   <img src="https://img.shields.io/badge/Telemetry-Zero%20Trackers%20·%20No%20Ads-EC4899?style=for-the-badge" alt="Zero Trackers" />
+  <a href="https://t.me/MEDIOCommunity"><img src="https://img.shields.io/badge/Telegram-Official%20Group-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Support Group" /></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.0/MEDIO-v1.1.0-arm64.apk">
     <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.0%20·%2050.2%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.0 APK" />
+  </a>
+  <a href="https://t.me/MEDIOCommunity">
+    <img src="https://img.shields.io/badge/💬%20JOIN%20TELEGRAM%20COMMUNITY-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Telegram Community" />
   </a>
 </p>
 
