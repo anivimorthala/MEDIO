@@ -19,7 +19,7 @@ Welcome to **MEDIO**, your all-in-one offline-first Android suite uniting a **St
 ## 1. Getting Started & Permissions
 
 ### Installation
-1. Download **`MEDIO-v1.1.2-arm64.apk`** from the [GitHub Releases](https://github.com/anivimorthala/MEDIO/releases/tag/v1.1.2) page.
+1. Download **`MEDIO-v1.1.3-arm64.apk`** from the [GitHub Releases](https://github.com/anivimorthala/MEDIO/releases/tag/v1.1.3) page.
 2. Tap the downloaded file in your notification bar or file manager.
 3. If prompted with *"For your security, your phone is not allowed to install unknown apps from this source"*, tap **Settings** and enable **"Allow from this source"**.
 4. Tap **Install** and open **MEDIO**.
@@ -149,7 +149,7 @@ Keep your most confidential photos, videos, and documents private:
 **A:** No. MEDIO is built from the ground up as a **100% offline application**. It has zero internet-dependent features and does not transmit any data.
 
 #### Q: Which APK should I install?
-**A:** Download **`MEDIO-v1.1.2-arm64.apk`**. Over 99% of Android phones released in the last 8 years use 64-bit ARM processors. If you have an older phone (32-bit), download `MEDIO-v1.1.2-arm32.apk`.
+**A:** Download **`MEDIO-v1.1.3-arm64.apk`**. Over 99% of Android phones released in the last 8 years use 64-bit ARM processors. If you have an older phone (32-bit), download `MEDIO-v1.1.3-arm32.apk`.
 
 #### Q: How do I backup my playlists and vault?
 **A:** Go to **Settings → Backup & Restore**. You can export an encrypted backup file containing your playlists, favorites, and settings, and restore it on any device.
