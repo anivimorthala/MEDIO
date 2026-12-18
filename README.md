@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.1.9-06B6D4?style=for-the-badge" alt="Version v1.1.9" />
+  <img src="https://img.shields.io/badge/Version-v1.2.0-06B6D4?style=for-the-badge" alt="Version v1.2.0" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Privacy-100%25%20Offline--First-F59E0B?style=for-the-badge" alt="100% Offline-First" />
   <img src="https://img.shields.io/badge/Security-AES--256%20Vault-8B5CF6?style=for-the-badge" alt="AES-256 Vault" />
@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-arm64.apk">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.1.9%20·%2091.5%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.1.9 APK" />
+  <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-arm64.apk">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK%20(v1.2.0%20·%2091.5%20MB)-00C853?style=for-the-badge" alt="Download MEDIO v1.2.0 APK" />
   </a>
   <a href="https://t.me/MEDIOCommunity">
     <img src="https://img.shields.io/badge/💬%20JOIN%20TELEGRAM%20COMMUNITY-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Telegram Community" />
@@ -27,17 +27,17 @@
 </p>
 
 <p align="center">
-  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-arm32.apk">Download ARM32 APK (74.1 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-x86_64.apk">Download x86_64 APK (98.3 MB)</a></sub>
+  <sub>Recommended for 99% of Android phones (64-bit ARM). Older 32-bit phone? <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-arm32.apk">Download ARM32 APK (74.1 MB)</a> · Emulators &amp; PC: <a href="https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-x86_64.apk">Download x86_64 APK (98.3 MB)</a></sub>
 </p>
 
 ---
 
-## 🆕 What's New in `v1.1.9` — Smaller Updates, Downloaded in the Background ⬇️
+## 🆕 What's New in `v1.2.0` — MEDIO Share, Simpler and Faster for Groups 📲
 
-- **📦 Smaller Delta Updates (~9 MB):** Starting from `v1.1.9`, future updates download only what changed (~9 MB instead of ~95 MB) and verify the rebuilt APK byte-for-byte via SHA-256 before installing (offering the full APK safely if a patch cannot apply).
-- **⬇️ Background Resumable Downloads:** Powered by Android's DownloadManager — navigate back, switch apps, or close MEDIO and updates keep downloading cleanly, resuming after lost networks without re-downloading bytes.
-- **🔔 Ready-to-Install Prompts:** Get a *"MEDIO is ready — Tap to install"* notification and an instant **Install** prompt on return.
-- **📋 Everything in MEDIO Welcome &amp; Quick Overview:** Clear 2-slide showcase covering Gallery, all 10 Pro photo tools, Photo Search &amp; People, Video, Music, Files, App Vault, MEDIO Share, Phone Clone, and Backup — plus resilient 3-retry Phone Clone file transfers and one-tap **Send error log** in `Settings › About`.
+- **📲 MEDIO Share in Four Tabs (`Receive · Send · Group · New phone`):** Each tab has one clear job — **Receive** shows only your code with no clutter banner, **Send** gives one-tap *Photos, Music, Videos, Files* or *Scan code, choose after*, **Group** walks through 3 simple steps (*Start a group* / *Join a group*), and **New phone** launches Phone Clone with clear move icons.
+- **👥 Pass It On (Exponential Group Sharing):** Each phone that finishes receiving opens a nearby group copy (`~xx`) and helps seed files (`1 → 2 → 4 → 8`), turning a 2 GB share across 15 phones into minutes instead of a single queue. Waiting phones auto-switch to a closer copy; battery-friendly (Android 10+, requires ≥ 20% battery or charging, stops 3 min after the last phone or on **Stop passing on**).
+- **🔁 Phone Clone &amp; Reliability Fixes:** Resume cards clearly state *Resume as new phone* (shows code) vs *Resume as old phone* (scans code), expiring after 24 hours or once received. **Cancel** now stops the other phone from redialling immediately, scanning a new code halts older attempts, group hosts reliably deliver all files, and startup font errors are gone.
+- **📦 Small Delta Updates Ready (`~8.55–8.97 MB`):** Users on `v1.1.7`, `v1.1.8`, or `v1.1.9` receive a lightweight byte-verified delta patch automatically (~91% smaller than a full APK).
 
 ---
 
@@ -116,8 +116,8 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 | Module | Core Capabilities |
 | :--- | :--- |
 | **🧭 3 Switchable Navigation Modes** | Switch instantly between **Classic Mode** (upward-responsive dual mini-player &amp; bottom tabs), **Dynamic Island** (floating status pill expanding into a 4-in-1 launcher), and **Floating Edge Sidebar** (dockable to Left/Right edge and Top/Down position for effortless curved screen reach). |
-| **📱 Phone Clone &amp; MEDIO Share** | First-time reliable Wi-Fi transfers with zero internet: 3-retry bad-file handling, auto-recovery through restored Android links, **Copy N files again**, background **Hide** mode, and step-by-step **Install all**. |
-| **⬇️ Small Background Updates** | Future releases download lightweight binary delta patches (~9 MB) via Android DownloadManager in the background and verify rebuilt APKs byte-for-byte with SHA-256. |
+| **📲 MEDIO Share (4 Tabs) &amp; Pass It On** | Four clean tabs (**Receive · Send · Group · New phone**), **Pass it on** multi-phone seeding for large group transfers (`1 → 2 → 4 → 8`), Phone Clone role-labeled resume cards, instant **Cancel** handshake stop, and reliable 3-retry transfers over offline Wi-Fi. |
+| **⬇️ Small Delta Background Updates** | Built-in updater downloads ~8.6 MB binary delta patches via Android DownloadManager (`medio_patches.json`) and verifies rebuilt APKs byte-for-byte via SHA-256. |
 | **👨‍👩‍👧 People, Instant OCR &amp; Album Style** | Offline face grouping (plus pets &amp; documents), instant in-photo text OCR search right at launch with thermal-aware scanning, duplicate/similar photo cleanup, and customizable shapes/sizes (*square, rounded, circle, oval*). |
 | **🪄 Pro Photo Tools &amp; Studio Editor** | Download-once offline **Erase, Cutout, Sky, Restore, Colorize, Portrait, Denoise, Ultra HD, Enhance, and Bokeh** with live previews, WhatsApp sticker/GIF cutout export, Photos to PDF quality presets, EXIF removal on share, and 12 non-destructive filters. |
 | **🎨 Themes, Glass Look &amp; Custom Editor** | Pure White / Dark modes, 12 solid designs per app, translucent **Glass** toggle over any theme, full-screen searchable Settings, and a live **Custom** color editor. |
@@ -129,7 +129,7 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 ## 🚀 Quick Start (3 Steps)
 
-1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.1.9`)** button above for the recommended `arm64-v8a` build.
+1. **Download APK** — Tap the green **DOWNLOAD APK (`v1.2.0`)** button above for the recommended `arm64-v8a` build (or check **Settings › About › Check for updates** inside MEDIO `v1.1.9` for a ~8.55 MB delta patch update!).
 2. **Install on Android** — Open the downloaded APK and allow **"Install from this source"** in your browser/Files app if prompted.
 3. **Grant Storage Permission** — Launch **MEDIO** and allow storage access so it can organize your media library.
 
@@ -141,37 +141,53 @@ MEDIO's standout architectural feature is its **switchable navigation engine**, 
 
 | Guide | Description |
 | :--- | :--- |
-| 📖 **[How to Use MEDIO](docs/HOW_TO_USE.md)** | Complete walkthrough of navigation modes, themes, gestures, photo editing, Pro tools, Phone Clone, video subtitles, music lyrics, archive handling, backups, and vault setup. |
+| 📖 **[How to Use MEDIO](docs/HOW_TO_USE.md)** | Complete walkthrough of navigation modes, themes, gestures, photo editing, Pro tools, MEDIO Share, Phone Clone, video subtitles, music lyrics, archive handling, backups, and vault setup. |
 | 🛡️ **[Privacy &amp; Security Architecture](docs/HOW_TO_USE.md#7-security-vault--safe-trash)** | Details on AES-256 vault encryption, PBKDF2 key derivation, screenshot blocking, EXIF stripping, and zero-telemetry architecture. |
-| 📦 **[GitHub Releases Hub](https://github.com/anivimorthala/MEDIO/releases)** | Download standalone APK binaries for all CPU architectures with verified cryptographic checksums. |
+| 📦 **[GitHub Releases Hub](https://github.com/anivimorthala/MEDIO/releases)** | Download standalone APK binaries and delta patches for all CPU architectures with verified cryptographic checksums. |
 
 ---
 
-## 📦 Download &amp; Verification (`v1.1.9`)
+## 📦 Download &amp; Verification (`v1.2.0`)
+
+### Full APK Binaries
 
 | Build | Architecture | Size | SHA-256 Checksum |
 | :--- | :--- | :---: | :--- |
-| **[MEDIO-v1.1.9-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 91.48 MB | `B89350B7B9E9DC43286AF31D1CA63FE7D37D0F7505DDBB9257CDA293118E1113` |
-| **[MEDIO-v1.1.9-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 74.11 MB | `19AB22EEB9C41E8B2E9AF859DFF800845DB488B134EEF3EDDBC42DDAFD081320` |
-| **[MEDIO-v1.1.9-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.1.9/MEDIO-v1.1.9-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 98.29 MB | `3805EB89CFB37C70CBA4BC517C1CAC2967AE0A498478532BFCCD0B45958661E1` |
+| **[MEDIO-v1.2.0-arm64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-arm64.apk)** *(Recommended)* | 64-bit ARM (`arm64-v8a`) | 91.48 MB | `FE9A99079CB5B8EEC659CA274D9D312BCFC0B963E6B3537BA89CD34897FB470D` |
+| **[MEDIO-v1.2.0-arm32.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-arm32.apk)** *(Older phones)* | 32-bit ARM (`armeabi-v7a`) | 74.08 MB | `A6B63DE9AB2B4D0F5262AAC7FBD851C962418FC6BD01E4CB2204FB6FC782854D` |
+| **[MEDIO-v1.2.0-x86_64.apk](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/MEDIO-v1.2.0-x86_64.apk)** *(Emulators &amp; PC)* | 64-bit x86 (`x86_64`) | 98.29 MB | `6415337E4F1124ADDC0DF9D11BBDB998DDD7668FEB4379FAB561A36B749B2ECA` |
+
+### Small Delta Update Patches (`medio_patches.json`)
+
+| Architecture | Upgrade From | Delta Patch File | Patch Size | Full APK Size | Savings |
+| :--- | :---: | :--- | :---: | :---: | :---: |
+| `arm32` | `v1.1.9` → `v1.2.0` | [medio_arm32_1.1.9_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm32_1.1.9_to_1.2.0.patch) | 8.97 MB | 74.08 MB | ~88% smaller |
+| `arm32` | `v1.1.8` → `v1.2.0` | [medio_arm32_1.1.8_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm32_1.1.8_to_1.2.0.patch) | 8.97 MB | 74.08 MB | ~88% smaller |
+| `arm32` | `v1.1.7` → `v1.2.0` | [medio_arm32_1.1.7_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm32_1.1.7_to_1.2.0.patch) | 8.97 MB | 74.08 MB | ~88% smaller |
+| `arm64` | `v1.1.9` → `v1.2.0` | [medio_arm64_1.1.9_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm64_1.1.9_to_1.2.0.patch) | 8.55 MB | 91.48 MB | ~91% smaller |
+| `arm64` | `v1.1.8` → `v1.2.0` | [medio_arm64_1.1.8_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm64_1.1.8_to_1.2.0.patch) | 8.55 MB | 91.48 MB | ~91% smaller |
+| `arm64` | `v1.1.7` → `v1.2.0` | [medio_arm64_1.1.7_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_arm64_1.1.7_to_1.2.0.patch) | 8.55 MB | 91.48 MB | ~91% smaller |
+| `x86_64` | `v1.1.9` → `v1.2.0` | [medio_x86_64_1.1.9_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_x86_64_1.1.9_to_1.2.0.patch) | 8.56 MB | 98.29 MB | ~91% smaller |
+| `x86_64` | `v1.1.8` → `v1.2.0` | [medio_x86_64_1.1.8_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_x86_64_1.1.8_to_1.2.0.patch) | 8.56 MB | 98.29 MB | ~91% smaller |
+| `x86_64` | `v1.1.7` → `v1.2.0` | [medio_x86_64_1.1.7_to_1.2.0.patch](https://github.com/anivimorthala/MEDIO/releases/download/v1.2.0/medio_x86_64_1.1.7_to_1.2.0.patch) | 8.56 MB | 98.29 MB | ~91% smaller |
 
 <details>
 <summary><b>Click to expand full SHA-1 &amp; MD5 hash keys</b></summary>
 
-#### `MEDIO-v1.1.9-arm64.apk`
-- **SHA-256**: `B89350B7B9E9DC43286AF31D1CA63FE7D37D0F7505DDBB9257CDA293118E1113`
-- **SHA-1**: `EA52ACC343E9392064361985097C13FBF555A64F`
-- **MD5**: `07CCAF832E03D06CAA064D0FDB7B37CE`
+#### `MEDIO-v1.2.0-arm64.apk`
+- **SHA-256**: `FE9A99079CB5B8EEC659CA274D9D312BCFC0B963E6B3537BA89CD34897FB470D`
+- **SHA-1**: `DCE4AB18DE4E7C8F465872A0103A6917C799D8FF`
+- **MD5**: `E626D589530E42EC3D665308181128F4`
 
-#### `MEDIO-v1.1.9-arm32.apk`
-- **SHA-256**: `19AB22EEB9C41E8B2E9AF859DFF800845DB488B134EEF3EDDBC42DDAFD081320`
-- **SHA-1**: `45B6D3E4E2CBE01BFC6675A68A643DC59BFD701A`
-- **MD5**: `C11AAF91174465E952BBA29B1DAF6430`
+#### `MEDIO-v1.2.0-arm32.apk`
+- **SHA-256**: `A6B63DE9AB2B4D0F5262AAC7FBD851C962418FC6BD01E4CB2204FB6FC782854D`
+- **SHA-1**: `AB4782727E8B9BE473A2DC29292995FCE074AA13`
+- **MD5**: `78516233ED5FB0618D067BAD1AB4E5B8`
 
-#### `MEDIO-v1.1.9-x86_64.apk`
-- **SHA-256**: `3805EB89CFB37C70CBA4BC517C1CAC2967AE0A498478532BFCCD0B45958661E1`
-- **SHA-1**: `58C8F28951BDAD2D8B210C525FD7B6F6D1730A09`
-- **MD5**: `6527997631D952505ADAA7D8F073F246`
+#### `MEDIO-v1.2.0-x86_64.apk`
+- **SHA-256**: `6415337E4F1124ADDC0DF9D11BBDB998DDD7668FEB4379FAB561A36B749B2ECA`
+- **SHA-1**: `5E76B80831FDC63541E871455688ED6A1C8903F3`
+- **MD5**: `90AF31EBC389504965E8677536315547`
 
 </details>
 
